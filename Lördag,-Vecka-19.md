@@ -8,6 +8,7 @@ Några frågor som uppstått under dagen är:
 
 Fokus på nästa gång:
 * Lösa de problem som uppstått idag, se ovan.
+* Varför fungerar inte id't i routen under /business/:id.
 * Felhantering med sessions. Därmed även validera indata.
 * Kod som följer DRY, med before-block.
 * Cool down.
